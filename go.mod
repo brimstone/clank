@@ -9,7 +9,7 @@ require (
 	github.com/brimstone/go-vector v0.0.0-20261028211950-1efb7c77eb13
 	github.com/go-andiamo/splitter v1.2.5
 	github.com/ijt/go-anytime v1.9.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/ollama/ollama v0.40.13
 	github.com/rhysd/go-github-selfupdate v1.2.3
 	github.com/spf13/cobra v1.10.2
