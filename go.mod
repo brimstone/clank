@@ -1,6 +1,6 @@
 module github.com/brimstone/clank
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/anthonynsimon/bild v0.17.1
@@ -10,7 +10,7 @@ require (
 	github.com/go-andiamo/splitter v1.2.5
 	github.com/ijt/go-anytime v1.9.2
 	github.com/modelcontextprotocol/go-sdk v1.9.1
-	github.com/ollama/ollama v0.40.22
+	github.com/ollama/ollama v0.40.24
 	github.com/rhysd/go-github-selfupdate v1.2.3
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
@@ -37,7 +37,7 @@ require (
 	github.com/ulikunitz/xz v0.5.14 // indirect
 	github.com/wk8/go-ordered-map/v2 v2.1.8 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/crypto/openpgp v0.1.0-deprecated // indirect
 	golang.org/x/image v0.47.0 // indirect
 	golang.org/x/oauth2 v0.35.0 // indirect
