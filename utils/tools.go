@@ -182,6 +182,7 @@ func SetupTool(ctx context.Context, name string, s MCPServer) (MCPClient, []api.
 		f.Name = tool.Name
 		f.Description = tool.Description
 		f.Parameters.Properties = api.NewToolPropertiesMap()
+		f.Parameters.Type = "object"
 		is := tool.InputSchema.(map[string]any)
 
 		required, ok := is["required"]
@@ -214,6 +215,7 @@ func SetupTool(ctx context.Context, name string, s MCPServer) (MCPClient, []api.
 		}
 
 		toolFuncs = append(toolFuncs, api.Tool{
+			Type:     "function",
 			Function: f,
 		})
 
